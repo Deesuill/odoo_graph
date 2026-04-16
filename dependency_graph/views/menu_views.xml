@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="action_dependency_graph" model="ir.actions.client">
+        <field name="name">App Dependency Graph</field>
+        <field name="tag">dependency_graph_action</field>
+    </record>
+
+    <menuitem id="menu_dependency_graph"
+              name="Dependency Graph"
+              parent="base.menu_management"
+              action="action_dependency_graph"
+              sequence="10"/>
+</odoo>
